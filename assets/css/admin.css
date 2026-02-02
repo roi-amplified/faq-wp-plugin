@@ -1,0 +1,224 @@
+/**
+ * FAQ Knowledge Base - Admin Styles v2
+ */
+
+.faq-kb-admin-wrap {
+    max-width: 900px;
+    margin: 20px 20px 20px 0;
+}
+
+/* Tabs */
+.faq-kb-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #ccd0d4;
+    margin-bottom: 0;
+}
+
+.faq-kb-tab {
+    padding: 12px 20px;
+    background: #f0f0f1;
+    border: 1px solid #ccd0d4;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    margin-right: -1px;
+    margin-bottom: -1px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #50575e;
+}
+
+.faq-kb-tab:hover {
+    background: #fff;
+    color: #135e96;
+}
+
+.faq-kb-tab.active {
+    background: #fff;
+    color: #1d2327;
+    border-bottom-color: #fff;
+}
+
+/* Tab Content */
+.faq-kb-tab-content {
+    display: none;
+}
+
+.faq-kb-tab-content.active {
+    display: block;
+}
+
+/* Cards */
+.faq-kb-admin-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-top: none;
+    padding: 25px;
+}
+
+.faq-kb-admin-card:first-child {
+    border-top: 1px solid #ccd0d4;
+    border-radius: 0 4px 0 0;
+}
+
+.faq-kb-admin-card h2 {
+    margin: 0 0 15px 0;
+    padding: 0;
+    font-size: 1.2em;
+    border: none;
+}
+
+.faq-kb-admin-card + .faq-kb-admin-card {
+    border-top: 1px solid #eee;
+}
+
+/* Settings page styling */
+form .faq-kb-admin-card {
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+/* Results Messages */
+.faq-kb-success {
+    background: #d4edda;
+    color: #155724;
+    padding: 12px 16px;
+    border-radius: 4px;
+    border: 1px solid #c3e6cb;
+    margin-top: 15px;
+}
+
+.faq-kb-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 12px 16px;
+    border-radius: 4px;
+    border: 1px solid #f5c6cb;
+    margin-top: 15px;
+}
+
+.faq-kb-info {
+    background: #cce5ff;
+    color: #004085;
+    padding: 12px 16px;
+    border-radius: 4px;
+    border: 1px solid #b8daff;
+    margin-top: 15px;
+}
+
+/* Drag and Drop Reorder */
+.faq-kb-reorder-list {
+    margin-top: 20px;
+}
+
+.faq-kb-reorder-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    margin-bottom: -1px;
+    cursor: move;
+    transition: background-color 0.15s ease;
+}
+
+.faq-kb-reorder-item:first-child {
+    border-radius: 4px 4px 0 0;
+}
+
+.faq-kb-reorder-item:last-child {
+    border-radius: 0 0 4px 4px;
+    margin-bottom: 0;
+}
+
+.faq-kb-reorder-item:hover {
+    background: #f6f7f7;
+}
+
+.faq-kb-reorder-item.ui-sortable-helper {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-color: #2271b1;
+}
+
+.faq-kb-reorder-item.ui-sortable-placeholder {
+    visibility: visible !important;
+    background: #f0f6fc;
+    border: 2px dashed #2271b1;
+}
+
+.faq-kb-reorder-handle {
+    color: #999;
+    cursor: move;
+}
+
+.faq-kb-reorder-title {
+    flex: 1;
+    font-weight: 500;
+}
+
+.faq-kb-reorder-actions a {
+    color: #2271b1;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.faq-kb-reorder-empty {
+    padding: 40px;
+    text-align: center;
+    color: #666;
+    background: #f6f7f7;
+    border: 1px dashed #ccd0d4;
+    border-radius: 4px;
+}
+
+/* Loading state */
+.faq-kb-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Tables */
+.faq-kb-admin-card table.widefat {
+    margin-top: 15px;
+}
+
+/* Color Picker */
+input[type="color"] {
+    width: 50px;
+    height: 36px;
+    padding: 2px;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+/* Form table fixes */
+.form-table th {
+    width: 200px;
+}
+
+.form-table .description {
+    color: #646970;
+    margin-top: 4px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .faq-kb-tabs {
+        flex-direction: column;
+    }
+    
+    .faq-kb-tab {
+        border-radius: 0;
+        margin: 0;
+        border-bottom: 1px solid #ccd0d4;
+    }
+    
+    .faq-kb-tab:first-child {
+        border-radius: 4px 4px 0 0;
+    }
+}

@@ -1,0 +1,13 @@
+category,question,answer,approved
+Getting Started,How do I create an account?,"Visit our website and click Sign Up in the top right corner. Enter your email and create a password. You'll receive a confirmation email to verify your account.",yes
+Getting Started,What are the system requirements?,"Our platform works on any modern web browser including Chrome, Firefox, Safari, and Edge. We recommend keeping your browser updated to the latest version for the best experience.",yes
+Getting Started,How do I reset my password?,"Click Forgot Password on the login page. Enter your email address and we'll send you a reset link. The link expires after 24 hours for security.",yes
+Billing & Payments,What payment methods do you accept?,"We accept all major credit cards (Visa, Mastercard, American Express), PayPal, and bank transfers for annual plans.",yes
+Billing & Payments,How do I update my billing information?,"Go to Settings > Billing > Payment Methods. Click Edit next to your current payment method or Add New to add a different card.",yes
+Billing & Payments,Can I get a refund?,"We offer a 30-day money-back guarantee for all new subscriptions. Contact our support team within 30 days of your purchase for a full refund.",no
+My Account,How do I change my email address?,"Navigate to Settings > Account > Email. Enter your new email address and confirm with your password. You'll need to verify the new email before the change takes effect.",yes
+My Account,How do I delete my account?,"Go to Settings > Account > Delete Account. Please note this action is permanent and cannot be undone. All your data will be permanently removed.",no
+My Account,Can I have multiple users on one account?,"Yes! Business and Enterprise plans support multiple team members. Go to Settings > Team to invite users and manage permissions.",yes
+Technical Support,Why is the page loading slowly?,"Try clearing your browser cache and cookies. If the issue persists check your internet connection or try a different browser.",yes
+Technical Support,I'm getting an error message. What should I do?,"Take a screenshot of the error and contact our support team with details about what you were doing when the error occurred. Include your browser version and operating system.",no
+Technical Support,Is my data backed up?,"Yes all data is automatically backed up daily. Backups are stored securely and retained for 30 days allowing for recovery if needed.",yes
